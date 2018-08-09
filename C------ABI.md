@@ -21,6 +21,16 @@ C++ ABI指的是C++代码的使用者和实现代码的系统和库之间的接�
 5. 各种对象代码约定
 
 ## 1.1 定义
+Aggregate is an array or a class with 
+1. no user-defined constructors
+2. no private or protected non-static data members
+3. no base classes 
+4. no virtual functions
+
+POD (Plain Old Data) is an aggregate :
+1. with *NO* user-defined copy-assignment operator or destructor
+2. NONE of its nonstatic members is a non-POD class, array of non-POD, or a reference
+
 * alignment of a type T ( or object X)
 * baseclass of a class T
 * base object destructor of a class T
